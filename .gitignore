@@ -8,3 +8,5 @@ rvg.Rproj
 todo.md
 revdep
 .positai
+tests/testthat/_problems/
+tests/testthat/testthat-problems.rds
