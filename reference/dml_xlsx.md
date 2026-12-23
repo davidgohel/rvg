@@ -93,7 +93,7 @@ dml_xlsx(
 dml_xlsx(file = tempfile())
 plot(1:11, (-5:5)^2, type = "b", main = "Simple Example")
 dev.off()
-#> agg_record_1ac95a155e5f 
-#>                       2 
+#> agg_record_1abf841e2f9 
+#>                      2 
 # }
 ```
